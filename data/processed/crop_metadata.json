@@ -1,0 +1,9 @@
+{
+  "original_width": 1280,
+  "original_height": 720,
+  "crop_top": 75,
+  "crop_bottom": 648,
+  "cropped_width": 1280,
+  "cropped_height": 573,
+  "overlay_bar_top": 648
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# YOLO weights (downloaded automatically on first run)
+*.pt
+
+# Large media and generated frame assets
+data/*.mp4
+data/processed/frames/
+data/processed/trimmed_0-56s_cropped.mp4
+
+# YOLO inference outputs
+runs/
+yolo_samples/
