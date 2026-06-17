@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+.vscode/
 
 # YOLO weights (downloaded automatically on first run)
 *.pt
@@ -10,7 +11,11 @@ __pycache__/
 data/*.mp4
 data/processed/frames/
 data/processed/trimmed_0-56s_cropped.mp4
+scripts/__pycache__/
 
 # YOLO inference outputs
 runs/
 yolo_samples/
+
+# Python Testing Notebooks
+scripts/ts_forecaster.ipynb
