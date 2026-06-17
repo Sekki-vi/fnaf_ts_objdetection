@@ -21,8 +21,8 @@ def detect_and_show(image_path, conf=0.25):
 # Video file:
 model.predict(
     source="/Users/kenyonjones/Documents/Things that were on my desktop/Cursor/fnaf_ts_objdetection/data/processed/trimmed_0-56s_cropped.mp4",
-    conf=0.80,
-    classes=[0],   # person only
+    conf=0.25,
+    #classes=[0],   # person only
     show=True,
     save=True,
 )
