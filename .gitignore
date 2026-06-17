@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .vscode/
+.mplcache/
 
 # YOLO weights (downloaded automatically on first run)
 *.pt

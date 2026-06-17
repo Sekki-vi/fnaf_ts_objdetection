@@ -2,13 +2,16 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
 from statsmodels.tsa.seasonal import seasonal_decompose
 from statsmodels.tsa.stattools import adfuller
 from statsmodels.tsa.arima.model import ARIMA
 from statsmodels.graphics.tsaplots import plot_predict
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 # %%
-data = pd.read_csv('C:\\Users\\Karl Wise\\Documents\\GitHub\\fnaf_ts_objdetection\\data\\processed\\frame_detections.csv')
+data = pd.read_csv(PROJECT_ROOT / "data/processed/frame_detections.csv")
 
 # %%
 data
